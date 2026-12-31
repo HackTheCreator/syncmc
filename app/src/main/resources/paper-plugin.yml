@@ -1,0 +1,5 @@
+name: SyncMC
+version: '1.0'
+main: com.syncmc.PluginMain
+description: SyncMC plugins
+api-version: '26.4.1'
